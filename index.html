@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>scancard.org — A safe way to connect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #1b1b1b;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-top: 48px;
+    }
+    p {
+      font-size: 1rem;
+    }
+    .button {
+      display: inline-block;
+      background: #0F2E3A;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 20px 0;
+    }
+    .option-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-top: 24px;
+    }
+    .option {
+      background: #f6f6f5;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #888;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>scancard.org</h1>
+      <p>A safe, simple way to let people reach you — without sharing your number or email.</p>
+      <a href="#options" class="button">Get My Card</a>
+    </header>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <p>SafeGard lets someone scan your card, send you a message, and leave you in control. No apps. No accounts. Nothing stored after 7 days.</p>
+      <ul>
+        <li>1. Show or print your scancard QR</li>
+        <li>2. They scan and send a message</li>
+        <li>3. You receive it privately via SafeGard</li>
+      </ul>
+    </section>
+
+    <section id="options">
+      <h2>Choose how to use it</h2>
+      <div class="option-list">
+        <div class="option">
+          <h3>📥 Download a QR</h3>
+          <p>Get a simple QR image you can keep on your phone, screen, or print yourself.</p>
+          <a class="button" href="#">Download QR</a>
+        </div>
+
+        <div class="option">
+          <h3>🖨️ Print-at-home Card</h3>
+          <p>Printable PDF layout you can trim and carry — wallet or badge size.</p>
+          <a class="button" href="#">Get PDF</a>
+        </div>
+
+        <div class="option">
+          <h3>💳 Order Cards</h3>
+          <p>Coming soon: pre-printed scancards shipped to you, in packs of 10 or more.</p>
+          <a class="button" href="#">Notify Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Built on SafeGard</h2>
+      <p>All scancards use SafeGard — our privacy-first messaging layer that deletes messages after 7 days and keeps your identity safe. Nothing is tracked. No one sees your contact details unless you choose to reply.</p>
+    </section>
+
+    <footer>
+      Part of the Pebble ecosystem · SafeGard · Bag.ID · CertifyWorks · Lumi.foo<br />
+      © Pebble — Privacy-first design.
+    </footer>
+  </div>
+</body>
+</html>
